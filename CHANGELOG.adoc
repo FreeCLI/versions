@@ -1,5 +1,9 @@
 = Changelog
 
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
 == Unreleased
 
 * Initial scaffold: README, MIT license, Antora component `tools` module `versions`, encoding guard. Seed: https://github.com/openshellorg/project-plans/blob/main/seeds/2026-10-26%20-%20universal-version-manager.md

@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -15,6 +16,15 @@ Universal version manager over the command namespace; ecosystems ship an extensi
 link:https://github.com/openshellorg/versions/issues[Report Bug] |
 link:https://github.com/openshellorg/versions/issues[Request Feature] |
 link:https://docs.opensh.org/tools/versions/index.html[Explore the docs]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
