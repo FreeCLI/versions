@@ -47,4 +47,4 @@ MIT - see link:LICENSE[].
 
 == Contact
 
-FreeCLI - openshell@freecli.org
+FreeCLI - openshell@devcentr.org
