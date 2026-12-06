@@ -7,4 +7,4 @@ Universal version manager over the command namespace; ecosystems ship an extensi
 
 Status: scaffold only.
 
-Design seed: link:https://github.com/openshellorg/project-plans/blob/main/seeds/2026-10-26%20-%20universal-version-manager.md[project-plans]. Concept: xref:open-shell-org::concept-command-namespace.adoc[Command namespace and context requests].
+Design seed: link:https://github.com/FreeCLI/project-plans/blob/main/seeds/2026-10-26%20-%20universal-version-manager.md[project-plans]. Concept: xref:freecli::concept-command-namespace.adoc[Command namespace and context requests].
